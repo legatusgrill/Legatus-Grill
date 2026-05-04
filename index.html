@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legatus Grill | Link Bio Premium</title>
+
+    <!-- SEO & Social Media -->
+    <meta name="description" content="Eleve seu padrão no churrasco · Cortes especiais · Parrilla · Defumação. Peça no Legatus Grill." />
+    <meta property="og:title" content="Legatus Grill | Link Bio" />
+    <meta property="og:description" content="A melhor experiência em churrasco e parrilla de Manaus." />
+    <meta property="og:image" content="assets/img/logo.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#050505" />
+
+    <link rel="icon" type="image/x-icon" href="assets/img/logo.jpg">
+
+    <!-- Tailwind & Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#ff2a2a",
+                dark: "#050505",
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      body {
+        background:
+          radial-gradient(circle at top, rgba(255, 42, 42, 0.15), transparent 45%),
+          #050505;
+        color: white;
+      }
+
+      .animate-fade-in {
+        animation: fadeInUp 0.8s ease-out forwards;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(16px);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .card:hover {
+        transform: translateY(-4px) scale(1.01);
+        border-color: rgba(255, 42, 42, 0.4);
+        background: rgba(255, 255, 255, 0.08);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+      }
+
+      .logo-glow {
+        box-shadow: 0 0 30px rgba(255, 42, 42, 0.2);
+      }
+    </style>
+  </head>
+
+  <body class="font-sans min-h-screen selection:bg-brand-red/30">
+    <main class="max-w-md mx-auto px-6 py-16 flex flex-col items-center">
+
+      <header class="text-center mb-12 animate-fade-in">
+        <div class="relative inline-block mb-6 pt-4">
+          <div class="absolute -inset-1 bg-brand-red/20 blur-xl rounded-full opacity-50"></div>
+          
+          <div class="relative w-32 h-32 rounded-full mx-auto border-2 border-white/10 logo-glow overflow-hidden bg-black flex items-center justify-center">
+            <img 
+              id="logo-img"
+              src="assets/img/logo.jpg" 
+              onerror="handleLogoError(this)"
+              class="w-full h-full object-cover" 
+              alt="Logo Legatus Grill" 
+            />
+          </div>
+        </div>
+
+        <h1 class="text-4xl font-extrabold tracking-tight mb-2">Legatus Grill</h1>
+        <p class="text-gray-400 text-sm max-w-[280px] mx-auto leading-relaxed">
+          Eleve seu padrão no churrasco · Cortes especiais · Parrilla · Defumação
+        </p>
+      </header>
+
+      <section class="w-full space-y-4 animate-fade-in [animation-delay:200ms]">
+
+        <!-- CARDÁPIO -->
+        <a
+          id="link-cardapio"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card rounded-2xl p-6 flex justify-between items-center group"
+        >
+          <div class="flex items-center gap-4">
+            <div class="p-3 rounded-xl bg-brand-red/10 text-brand-red group-hover:scale-110 transition-transform">
+              <i data-lucide="utensils" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold">Cardápio Grill</h3>
+              <p class="text-sm text-gray-400">Nossa seleção de cortes nobres</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-gray-500 group-hover:text-brand-red transition-colors"></i>
+        </a>
+
+        <!-- WHATSAPP -->
+        <a
+          id="link-whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="card rounded-2xl p-6 flex justify-between items-center group"
+        >
+          <div class="flex items-center gap-4">
+            <div class="p-3 rounded-xl bg-green-500/10 text-green-500 group-hover:scale-110 transition-transform">
+              <i data-lucide="message-circle" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold">Fale no WhatsApp</h3>
+              <p class="text-sm text-gray-400">Faça seu pedido ou tire dúvidas</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-gray-500 group-hover:text-green-500 transition-colors"></i>
+        </a>
+
+      </section>
+
+      <footer class="mt-20 text-center opacity-50 text-[10px] uppercase tracking-widest animate-fade-in [animation-delay:400ms]">
+        &copy; 2026 Legatus Grill · Premium Experience
+      </footer>
+    </main>
+
+    <script>
+      const links = {
+        cardapio: "https://menu.cardapioweb.com/legatusgrill",
+        whatsapp: "https://wa.me/message/D5BFOVFBE5UAN1"
+      };
+
+      document.getElementById("link-cardapio").href = links.cardapio;
+      document.getElementById("link-whatsapp").href = links.whatsapp;
+
+      function handleLogoError(img) {
+        // Tenta extensões comuns caso o arquivo no servidor esteja diferente
+        const fallbacks = [
+          'assets/img/logo.png',
+          'assets/img/logo.jpeg',
+          'logo.jpg',
+          'logo.png'
+        ];
+        
+        if (!img.fallbackIndex) img.fallbackIndex = 0;
+        
+        if (img.fallbackIndex < fallbacks.length) {
+          const nextSrc = fallbacks[img.fallbackIndex];
+          img.fallbackIndex++;
+          img.src = nextSrc;
+        } else {
+          // Se tudo falhar, mostra um placeholder elegante
+          console.error("Não foi possível carregar a logo. Verifique se o arquivo assets/img/logo.jpg existe.");
+          img.style.display = 'none';
+          const parent = img.parentElement;
+          const placeholder = document.createElement('div');
+          placeholder.className = "text-brand-red font-bold text-2xl uppercase tracking-tighter";
+          placeholder.innerText = "LG";
+          parent.appendChild(placeholder);
+        }
+      }
+
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
